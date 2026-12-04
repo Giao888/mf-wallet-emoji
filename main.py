@@ -1,3 +1,7 @@
+"""One-emoji wallet mood — a make.fun entry.
+
+Writes the single emoji that sums up the wallet today to entry.txt.
+"""
 import os
 
 TEXT = '🫠'
